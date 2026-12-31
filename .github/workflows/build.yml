@@ -1,4 +1,4 @@
-name: Check & Build 
+name: Check & Build
 on:
   push:
     branches:
@@ -6,7 +6,6 @@ on:
   pull_request:
     branches:
       - main
-
 
 env:
   PNPM_VERSION: '12.29.0'
